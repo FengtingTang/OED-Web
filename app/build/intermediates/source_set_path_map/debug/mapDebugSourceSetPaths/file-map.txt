@@ -1,0 +1,7 @@
+com.tim.oedweb.app-pngs-0 /Users/international/Downloads/oed-webview-apk-2/app/build/generated/res/pngs/debug
+com.tim.oedweb.app-resValues-1 /Users/international/Downloads/oed-webview-apk-2/app/build/generated/res/resValues/debug
+com.tim.oedweb.app-packageDebugResources-2 /Users/international/Downloads/oed-webview-apk-2/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.tim.oedweb.app-packageDebugResources-3 /Users/international/Downloads/oed-webview-apk-2/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.tim.oedweb.app-debug-4 /Users/international/Downloads/oed-webview-apk-2/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.tim.oedweb.app-debug-5 /Users/international/Downloads/oed-webview-apk-2/app/src/debug/res
+com.tim.oedweb.app-main-6 /Users/international/Downloads/oed-webview-apk-2/app/src/main/res
